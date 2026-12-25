@@ -110,6 +110,28 @@ A hivatkozott szöveget ezután oda kell beilleszteni, ahol az meg szeretnénk h
   * Második beágyazott elem
 * Harmadik listajeles elem
 
+## Kódblokkok
+
+A kódblokkokban lévő kód színkiemelést kap, ha meg van adva a nyelv. A színek a kiválasztott színsémától függnek:
+
+````text
+```cpp
+// check for a valid result
+const auto result = divide(100, 10);
+if (!result) {
+    printf("Failed to calculate: %s", result.error().message());
+}
+```
+````
+
+```cpp
+// check for a valid result
+const auto result = divide(100, 10);
+if (!result) {
+    printf("Failed to calculate: %s", result.error().message());
+}
+```
+
 ## Táblázatok
 
 ```markdown

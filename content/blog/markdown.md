@@ -110,6 +110,28 @@ With the target of the citation to be added where it is supposed to appear (e.g.
   * Second nested item
 * Third unordered item
 
+## Code Blocks
+
+The code within code blocks is highlighted, if the language is set. The colors depend on the selected color scheme:
+
+````text
+```cpp
+// check for a valid result
+const auto result = divide(100, 10);
+if (!result) {
+    printf("Failed to calculate: %s", result.error().message());
+}
+```
+````
+
+```cpp
+// check for a valid result
+const auto result = divide(100, 10);
+if (!result) {
+    printf("Failed to calculate: %s", result.error().message());
+}
+```
+
 ## Tables
 
 ```markdown

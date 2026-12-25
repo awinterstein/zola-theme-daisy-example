@@ -110,6 +110,28 @@ Das Ziel des Beleglinks muss dann dort hinzugefügt werden, wo es erscheinen sol
   * Zweites verschachteltes Element
 * Drittes ungeordnetes Element
 
+## Code-Blöcke
+
+Der Code innerhalb von Code-Blöcken wird farblich hervorgehoben, wenn die Sprache angegeben ist. Die Farben hängen vom ausgewählten Farbschema ab:
+
+````text
+```cpp
+// check for a valid result
+const auto result = divide(100, 10);
+if (!result) {
+    printf("Failed to calculate: %s", result.error().message());
+}
+```
+````
+
+```cpp
+// check for a valid result
+const auto result = divide(100, 10);
+if (!result) {
+    printf("Failed to calculate: %s", result.error().message());
+}
+```
+
 ## Tabellen
 
 ```markdown
