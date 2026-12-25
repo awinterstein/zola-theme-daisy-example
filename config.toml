@@ -23,9 +23,11 @@ taxonomies = [
 [search]
 index_format = "elasticlunr_json"
 
-[markdown]
-highlight_code = true
-highlight_theme = "css"
+[markdown.highlighting]
+# Needed for the code blocks to use the colors of the selected color scheme
+style = "class"
+theme = "daisy"
+extra_themes = ["themes/daisy/syntax-theme.json"]
 
 [extra]
 # Put all your custom variables here
@@ -73,6 +75,9 @@ generate_feeds = true
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = true
 
+# The search settings are not inherited from the default language
+search = { index_format = "elasticlunr_json" }
+
 taxonomies = [
     { name = "tags", paginate_by = 2, feed = true },
     { name = "movies-directors", paginate_by = 2, feed = true },
@@ -87,6 +92,9 @@ generate_feeds = true
 
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = true
+
+# The search settings are not inherited from the default language
+search = { index_format = "elasticlunr_json" }
 
 taxonomies = [
     { name = "tags", paginate_by = 2, feed = true },
